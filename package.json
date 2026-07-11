@@ -1,0 +1,20 @@
+{
+  "name": "agent-memory-mini",
+  "version": "1.0.0",
+  "description": "Memoria de longo prazo minima para agente de atendimento: fato com escopo por usuario, recuperacao por relevancia e operacoes de atualizar e esquecer.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "keywords": [
+    "long-term-memory",
+    "support-agent",
+    "embedding",
+    "relevance-retrieval",
+    "llm"
+  ],
+  "author": "Joao Victor Souza",
+  "license": "MIT"
+}
